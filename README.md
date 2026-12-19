@@ -303,8 +303,8 @@ Keep it a **modular monolith** while that is sufficient. A well-tested, deployed
 
 Update this list as I complete each milestone. “Complete” means the project runs, the important behavior is tested, and I can explain how it works.
 
-- [ ] Set up .NET, an IDE, Git, and a GitHub repository
-- [ ] Build and document a small console application
+- [x] Set up .NET, an IDE, Git, and a GitHub repository
+- [x] Build and document a small console application ([Expense-tracker](./Expense-tracker/))
 - [ ] Complete the console service-request tracker
 - [ ] Model work orders and enforce business rules
 - [ ] Add JSON persistence, configuration, and logging

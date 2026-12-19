@@ -1,0 +1,19 @@
+# .NET / C# build outputs
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio / VS Code / Rider caches
+.vs/
+.idea/
+*.DotSettings.user
+
+# OS files
+Thumbs.db
+.DS_Store
