@@ -4,12 +4,11 @@
     {
         static void Main(string[] args)
         {
-            List<int> id = new List<int>();
-            Dictionary<string, decimal> description = new Dictionary<string, decimal>();
-
             ExpenseEntry expenseEntry = new ExpenseEntry();
+            Retriever retriever = new Retriever();
 
             expenseEntry.Database();
+            retriever.RetrieveData();
         }
     }
 }

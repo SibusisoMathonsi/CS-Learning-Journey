@@ -1,17 +1,19 @@
 using System.ComponentModel.DataAnnotations.Schema;
 using System.Data.Common;
 using System.Text;
+using Microsoft.VisualBasic;
 
 namespace ExpenseTracker
 {
     class ExpenseEntry
     {
+        protected const string dbFile = "dbFile.txt";
+        Retriever retriever = new Retriever();
 
         public void Database()
         {
-            var dbFile = "dbFile.txt";
-            int counter = 0;
-
+            var counter = 0;
+            int nextId = retriever.GetNextId();
             System.Console.WriteLine("EXPENSE ENTRY");
             while (true)
             {
@@ -29,17 +31,15 @@ namespace ExpenseTracker
                 if (!decimal.TryParse(Console.ReadLine(), out decimal cost))
                 {
                     System.Console.WriteLine("Invalid price. Please try again.");
-                    counter--;
                     continue;
                 }
-                
-                string entry = $"{counter} | {description} | {cost}";
+
+            
+                string entry = $"{nextId} | {description} | {cost}";
                 File.AppendAllText(dbFile, entry + Environment.NewLine);
                 System.Console.WriteLine("Saved!\n");
+                nextId++;
             }
-        }
-        void Icaller() {
-            Database();
         }
     }
 }
